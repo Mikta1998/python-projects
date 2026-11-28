@@ -1,0 +1,5 @@
+English: their  |  French: leurs
+English: far  |  French: loin
+English: let  |  French: laisser
+English: type  |  French: type
+English: be  |  French: sois
