@@ -32,7 +32,6 @@ def choose_flashcard():
     return card
 
 choose_flashcard()
-
 # ---------------------------- FLIP CARD ------------------------------- #
 
 def flip_card():
@@ -93,32 +92,3 @@ current_word = canvas.create_text(400, 263, text=card["French"], fill="black", f
 flip_timer_id = window.after(3000, flip_card)
 
 window.mainloop()
-
-"""website = Label(text="Website: ")
-website.grid(column=0, row=1)
-
-website_entry = Entry(window, width=35)
-website_entry.grid(column=1, row=1, columnspan=2, sticky="w")
-website_entry.focus()
-
-email_username = Label(text="Email/Username: ")
-email_username.grid(column=0, row=2)
-
-email_username_entry = Entry(window, width=35)
-email_username_entry.grid(column=1, row=2, columnspan=2, sticky="w")
-email_username_entry.insert(0, "filip@hotmail.com")
-
-password = Label(text="Password: ")
-password.grid(column=0, row=3)
-
-password_entry = Entry(window, width=25)
-password_entry.grid(column=1, row=3, sticky="w")
-
-generate_password_button = Button(text="Generate Password", highlightthickness=0, command=generate_password)
-generate_password_button.grid(column=2, row=3, sticky="e")
-
-add_password_button = Button(text="Add", width=45, command=save_password)
-add_password_button.grid(column=1, row=4, sticky="w", columnspan=2)
-
-add_search_button = Button(text="Search", command=search_password)
-add_search_button.grid(column=2, row=1, sticky="e", columnspan=2)"""
