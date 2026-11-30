@@ -1,9 +1,4 @@
-English: their  |  French: leurs
-English: far  |  French: loin
-English: let  |  French: laisser
-English: type  |  French: type
 English: be  |  French: sois
-English: could  |  French: pourrais
-English: no  |  French: aucun
-English: Earth  |  French: terre
-English: baby  |  French: bébé
+English: bedroom  |  French: chambre
+English: eyes  |  French: yeux
+English: account  |  French: compte
