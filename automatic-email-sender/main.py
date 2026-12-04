@@ -27,4 +27,4 @@ for index, row in df.iterrows():
             connection.login(user=my_email, password=password)
             connection.sendmail(from_addr=my_email,
                                 to_addrs=birthday_person_email,
-                                msg=f"Subject:Hello\n\n{updated_file}")
+                                msg=f"Subject:Happy Birthday\n\n{updated_file}")
