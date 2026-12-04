@@ -46,5 +46,5 @@ while True:
                 connection.login(user=my_email, password=password)
                 connection.sendmail(from_addr=my_email,
                                     to_addrs=my_email,
-                                    msg=f"Subject:Hello\n\nLook up! The ISS should be visible in the sky!")
+                                    msg=f"Subject:ISS NOTIFIER\n\nLook up! The ISS should be visible in the sky!")
     time.sleep(60)
